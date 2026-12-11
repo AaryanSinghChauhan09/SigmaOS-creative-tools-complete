@@ -1,0 +1,11 @@
+[package]
+name = "sigmaos-creative-tools-complete"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS component: SigmaOS-creative-tools-complete"
+[[bin]]
+name = "sigmaos-creative-tools-complete"
+path = "src/main.rs"
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
