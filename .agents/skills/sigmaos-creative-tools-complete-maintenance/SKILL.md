@@ -1,6 +1,6 @@
 ---
 name: sigmaos-creative-tools-complete-maintenance
-description: Maintain SigmaOS-creative-tools-complete (sigmaos): Creative tools suite manager — installs/checks the creative suite via sigmaos-pm.
+description: "Maintain SigmaOS-creative-tools-complete (sigmaos): Creative tools suite manager — installs/checks the creative suite via sigmaos-pm."
 ---
 
 # SigmaOS-creative-tools-complete Maintenance & Parity Skill
