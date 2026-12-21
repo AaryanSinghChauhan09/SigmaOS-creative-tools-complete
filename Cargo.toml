@@ -3,7 +3,7 @@ name = "sigmaos-creative-tools-complete"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Creative tools suite manager â installs/checks the creative suite via sigmaos-pm."
+description = "Creative tools suite manager — installs/checks the creative suite via sigmaos-pm."
 [[bin]]
 name = "sigmaos-creative-tools-complete"
 path = "src/main.rs"
