@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  creative_suite
+- Provides:  `creative_suite`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
